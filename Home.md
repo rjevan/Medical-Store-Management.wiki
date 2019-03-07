@@ -194,7 +194,7 @@ XAMP: database connection
 
 ### 9a. Team makeup
 
-Project Manage: Md. Raziur Rahman    
+Project Manager: Md. Raziur Rahman    
 Database Designer: Mithila Farhana, Tahmina Akter Etee         
 Front-End Developer: MD. Raziur rahman, Shah Md. Faysal             
 Back-End Developer: Mithila Farhana, Shah Md. Faysal              
