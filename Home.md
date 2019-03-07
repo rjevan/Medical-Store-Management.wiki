@@ -4,7 +4,7 @@ Welcome to the Medical-Store-Management wiki!
 ***
 
 
-## Problem Definition & Background
+## 1. Problem Definition & Background
 
 ***
 
@@ -12,7 +12,7 @@ Welcome to the Medical-Store-Management wiki!
 
 ### 1a. What is the problem or issue your project will solve or address?
 
-In a medical store, there are various types of medicine and equipment. if these are not arranged and recorded properly it is hard to find out any medicine or etc.Our project Medical Store Management will arrange and record all the data about dedicine and etc.which will hwlp to find out any kind of info about themedicine are available in the store.
+In a medical store, there are various types of medicine and equipment. if these are not arranged and recorded properly it is hard to find out any medicine or etc.Our project Medical Store Management will arrange and record all the data about medicine and etc.which will help to find out any kind of info about the medicine are available in the store.
 
 ### 1b. Why is this problem, issue or question important?
 
@@ -36,11 +36,11 @@ After solving this problem,the customer will get medicine or etc easily and the 
 1.How many medicine and equipment are available now?   
 2.what is the current demand?   
 3.How can we the previous record to present situation?   
-4.how many equepment need to be restored?    
+4.how many equipment need to be restored?    
 
 ### 1g. What preliminary work or pilot studies have you conducted? What results did you achieve? 
 
-All kinds of exchanges were done through hand , writting slip. But it was not enough efficient because slip are very unstable and hard to maintainand reserve.
+All kinds of exchanges were done through hand , writing slip. But it was not enough efficient because slip are very unstable and hard to maintain and reserve.
 
 ### 1h. What are the current gaps in knowledge about this issue? Will your project potentially fill these gaps? How?
 
@@ -74,7 +74,7 @@ Our project will fill the gap by recording the info of all things and will provi
 
 ### 2a. What is the ultimate purpose of your project? (Goal)
 
-Record All data to organise the store.
+Record All data to organize the store.
 
 ### 2b. What will change or happen as a result of the project? (Outcome Objectives)
 
@@ -87,25 +87,118 @@ We will use object oriented programming approach. it is most used framework.
 
 ***
 
-
-## 2. Project Management
+## 3. Plan of Work
 ***
 
 
-### 2a. How will the project be managed and/or administered within your organization?
+### 3a. What activities will be undertaken to achieve the goal and objectives? 
+
+1.Record all data    
+2.Update data   
+3.Notify all the activities   
+
+### 3b. What specific activities will be conducted to achieve each objective? Each activity should clearly relate to the achievement of one or more of the stated objectives.
+
+It will store all data so that we can use that in future if we need.
+
+### 3c. What are the expected outputs and outcomes of each active theta?  How will these activities generate the desired outcomes?  
+
+It refers to add data, delete data and modify data.
+
+### 3d. Develop a project implementation time line? When will activities occur? When will outputs and outcomes be generated? Break out your project timeline by weeks depending on founder requirements. Every activity should be on the implementation timeline.   
+
+It will notify all the activities to store manager so that he can know that.
+
+
+
+***
+
+## 4. Project Beneficiaries [Target Population]
+***
+***
+
+## 5. Project Management
+***
+
+
+### 5a. How will the project be managed and/or administered within your organization?
 
 we are 4 members in group. we will divide all work among us to do the project.
 
-### 2b. Who is the project manager and what are her/his qualifications for the role?
+### 5b. Who is the project manager and what are her/his qualifications for the role?
 
 project manager : Md. Raziur Rahman   
-Qualification: leadership, good behaviour, hardworking.
+Qualification: leadership, good behavior, hardworking.
 
-### 2c. How will you coordinate staff, partners, and subcontractors?
+### 5c. How will you coordinate staff, partners, and subcontractors?
 
 coordinate staff   
 Partner   
-Subcontractions
+Sub-contractions
 
 ***
 
+## 6. Project Monitoring & Evaluation
+***
+
+### 6a. What are the key indicators of project progress, impact, and success?
+
+record data in software successfully ,update data successfully.
+
+### 6b. How will these be tracked and measured?
+
+Notify all activities.
+
+### 6c. What are potential barriers to success and when may they occur?
+
+Barrier: Organize software properly on the whole system.
+
+### 6d. What methods and techniques will be used for overcoming potential barriers to success?
+
+Build the software carefully and save the work for backup.
+***
+
+## 7. Budget & Funding Plan
+***
+
+### 7a. Each activity in your plan of work will have a corresponding cost (whether cash or in-kind match, part of your federal grant request or from another source).  
+
+The store owner will pay a finite amount.
+
+### 7b. Identify other organizations that may/will make a financial contribution to this project (in kind or cash). 
+
+The customer will pay using the software for online use.
+***
+
+## 8. Risk, Assumptions, Software Development Process
+***
+### 8a. Risks
+
+System may be crush anytime by hacking
+
+### 8b. Assumptions
+
+1.Getting info   
+2.the customer will pay using the software for online use.   
+3.The store manager will organize the data        
+
+### 8c. Software development process
+
+Android Studio: java, xml    
+XAMP: database connection    
+
+***
+
+## 9. Team Details
+***
+
+### 9a. Team makeup
+
+Project Manage: Md. Raziur Rahman
+Database Designer: Mithila Farhana, Tahmina Akter Etee
+Front-End Developer: MD. Raziur rahman, Shah Md. Faysal
+Back-End Developer: Mithila Farhana, Shah Md. Faysal
+
+### 9b. communication plans
+
+Will make a group in slack. toggle, trello and github.
