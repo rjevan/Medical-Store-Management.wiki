@@ -1,0 +1,15 @@
+# UI DESIGNS
+
+![Purchase Record](https://github.com/rjevan/Medical-Store-Management/blob/master/UI%20snapshots/DSC_0048.JPG)
+
+![Pre Ordering](https://github.com/rjevan/Medical-Store-Management/blob/master/UI%20snapshots/DSC_0047.JPG)
+
+![Update Available Stock](https://github.com/rjevan/Medical-Store-Management/blob/master/UI%20snapshots/DSC_0046.JPG)
+
+![Available Drug List](https://github.com/rjevan/Medical-Store-Management/blob/master/UI%20snapshots/DSC_0045.JPG)
+
+![Daily Sold Out Drug List](https://github.com/rjevan/Medical-Store-Management/blob/master/IMG_20190312_113034.jpg)
+
+![Medicine Return](https://github.com/rjevan/Medical-Store-Management/blob/master/IMG_20190312_113040.jpg)
+
+![Sign Up Page](https://github.com/rjevan/Medical-Store-Management/blob/master/UI%20snapshots/New%20Account%20Page.png)
