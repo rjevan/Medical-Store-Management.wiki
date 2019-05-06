@@ -12,3 +12,7 @@ https://github.com/rjevan/Medical-Store-Management/blob/master/Resource/Sprint_1
 https://github.com/rjevan/Medical-Store-Management/blob/master/Resource/Sprint_1/logout.java
 
 https://github.com/rjevan/Medical-Store-Management/blob/master/Resource/Sprint_1/logout.xml
+
+https://github.com/rjevan/Medical-Store-Management/blob/master/Resource/Sprint_1/available.java
+
+https://github.com/rjevan/Medical-Store-Management/blob/master/Resource/Sprint_1/available.xml
